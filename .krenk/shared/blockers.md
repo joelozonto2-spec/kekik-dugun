@@ -1,0 +1,22 @@
+# Known Blockers
+
+- [analyst] Error detected in analyst: {"type":"system","message":"[analyst] stderr: Error: claude native binary not installed.\n\nEither p
+- [analyst] Error detected in analyst: {"type":"system","message":"[analyst] stderr: Error: claude native binary not installed.\n\nEither p
+- [strategist] Error detected in strategist: {"type":"system","message":"[strategist] stderr: Error: claude native binary not installed.\n\nEithe
+- [strategist] Error detected in strategist: {"type":"system","message":"[strategist] stderr: Error: claude native binary not installed.\n\nEithe
+- [architect] Error detected in architect: {"type":"system","message":"[architect] stderr: Error: claude native binary not installed.\n\nEither
+- [architect] Error detected in architect: {"type":"system","message":"[architect] stderr: Error: claude native binary not installed.\n\nEither
+- [builder] Error detected in builder: {"type":"system","message":"[builder] stderr: Error: claude native binary not installed.\n\nEither p
+- [builder] Error detected in builder: {"type":"system","message":"[builder] stderr: Error: claude native binary not installed.\n\nEither p
+- [qa] Error detected in qa: {"type":"system","message":"[qa] stderr: Error: claude native binary not installed.\n\nEither postin
+- [qa] Error detected in qa: {"type":"system","message":"[qa] stderr: Error: claude native binary not installed.\n\nEither postin
+- [guardian] Error detected in guardian: {"type":"system","message":"[guardian] stderr: Error: claude native binary not installed.\n\nEither 
+- [guardian] Error detected in guardian: {"type":"system","message":"[guardian] stderr: Error: claude native binary not installed.\n\nEither 
+- [sentinel] Error detected in sentinel: {"type":"system","message":"[sentinel] stderr: Error: claude native binary not installed.\n\nEither 
+- [sentinel] Error detected in sentinel: {"type":"system","message":"[sentinel] stderr: Error: claude native binary not installed.\n\nEither 
+- [security] Error detected in security: {"type":"system","message":"[security] stderr: Error: claude native binary not installed.\n\nEither 
+- [security] Error detected in security: {"type":"system","message":"[security] stderr: Error: claude native binary not installed.\n\nEither 
+- [scribe] Error detected in scribe: {"type":"system","message":"[scribe] stderr: Error: claude native binary not installed.\n\nEither po
+- [scribe] Error detected in scribe: {"type":"system","message":"[scribe] stderr: Error: claude native binary not installed.\n\nEither po
+- [devops] Error detected in devops: {"type":"system","message":"[devops] stderr: Error: claude native binary not installed.\n\nEither po
+- [devops] Error detected in devops: {"type":"system","message":"[devops] stderr: Error: claude native binary not installed.\n\nEither po
